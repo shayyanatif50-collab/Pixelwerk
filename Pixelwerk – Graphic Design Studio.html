@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pixelwerk – Graphic Design Studio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#f3efff;--ink:#1a1033;--muted:#5d5478;--card:#ffffff;--a:#ff4fa3;--b:#3d5afe;--c:#ffd23f;--line:#d9d1f0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140d26;--ink:#f3efff;--muted:#b3a9d1;--card:#1f1538;--line:#34285a}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',Georgia,sans-serif;line-height:1.05}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.wrap{max-width:1100px;margin:auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:800;font-size:26px}
+.logo i{color:var(--a);font-style:normal}
+nav ul{display:flex;gap:26px;list-style:none;padding:0;font-weight:500}
+nav a:hover{color:var(--a)}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:14px 26px;border-radius:999px;font-weight:500;border:0;cursor:pointer;font-size:16px;transition:transform .2s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:50px 0 90px}
+h1{font-size:clamp(46px,8vw,96px);font-weight:800;letter-spacing:-.03em}
+.hero p{max-width:480px;margin:24px 0 32px;color:var(--muted);font-size:19px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.art{position:relative;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}
+.art div{position:absolute;animation:float 7s ease-in-out infinite}
+.s1{width:62%;height:62%;background:var(--b);border-radius:50%;top:0;left:0}
+.s2{width:55%;height:55%;background:var(--a);border-radius:30px;bottom:0;right:0;transform:rotate(12deg);animation-delay:-2s!important}
+.s3{width:0;height:0;border-left:60px solid transparent;border-right:60px solid transparent;border-bottom:104px solid var(--c);top:46%;left:34%;animation-delay:-4s!important}
+@keyframes float{50%{translate:0 -18px}}
+@media(prefers-reduced-motion:reduce){.art div{animation:none}html{scroll-behavior:auto}}
+.marquee{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;padding:16px 0;font:800 26px 'Bricolage Grotesque',sans-serif}
+.marquee span{display:inline-block;animation:slide 24s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:90px 0}
+h2{font-size:clamp(34px,5vw,56px);font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+.sub{color:var(--muted);max-width:520px;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px}
+.card h3{font-size:24px;margin:16px 0 8px}
+.card p{color:var(--muted);font-size:16px}
+.ico{width:48px;height:48px;border-radius:14px}
+.work{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.work a{border-radius:22px;aspect-ratio:3/4;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;transition:transform .25s}
+.work a small{font:400 14px Inter,sans-serif;opacity:.85}
+.work a:hover{transform:scale(1.03)}
+.w1{background:linear-gradient(160deg,#3d5afe,#9b5cff)}
+.w2{background:linear-gradient(160deg,#ff4fa3,#ff8a5c)}
+.w3{background:#1a1033;border:1px solid #34285a}
+.w4{background:linear-gradient(160deg,#00b894,#3d5afe)}
+.w3,.w1,.w2,.w4{background-clip:padding-box}
+.contact{background:var(--ink);color:var(--bg);border-radius:32px;padding:60px 40px;text-align:center}
+.contact p{margin:10px auto 30px;opacity:.8;max-width:460px}
+.contact .btn{background:var(--c);color:#1a1033}
+footer{padding:36px 0;color:var(--muted);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.work{grid-template-columns:1fr 1fr}nav ul{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="#">pixelwerk<i>.</i></a>
+<ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#contact">Start a project</a></nav>
+<header class="hero">
+<div><h1>Design that makes people stop scrolling.</h1>
+<p>We’re a small graphic design studio creating logos, brand identities, social media and print design for ambitious businesses.</p>
+<div class="btns"><a class="btn" href="#work">See our work</a><a class="btn alt" href="#contact">Get a quote</a></div></div>
+<div class="art" aria-hidden="true"><div class="s1"></div><div class="s2"></div><div class="s3"></div></div>
+</header>
+</div>
+<div class="marquee" aria-hidden="true"><span>Logo design ✦ Branding ✦ Social media ✦ Posters ✦ Packaging ✦ UI design ✦ Logo design ✦ Branding ✦ Social media ✦ Posters ✦ Packaging ✦ UI design ✦ </span></div>
+<section id="services"><div class="wrap">
+<h2>What we design</h2><p class="sub">Everything your brand needs to look sharp, online and offline.</p>
+<div class="grid">
+<div class="card"><div class="ico" style="background:var(--b)"></div><h3>Logo & branding</h3><p>A logo, colors, fonts and guidelines that make your business easy to recognize.</p></div>
+<div class="card"><div class="ico" style="background:var(--a)"></div><h3>Social media design</h3><p>Posts, stories and ads that match your brand and get more clicks.</p></div>
+<div class="card"><div class="ico" style="background:var(--c)"></div><h3>Print & packaging</h3><p>Flyers, posters, business cards and boxes that are ready for the printer.</p></div>
+</div></div></section>
+<section id="work" style="padding-top:0"><div class="wrap">
+<h2>Recent work</h2><p class="sub">A few projects we’re proud of.</p>
+<div class="work">
+<a href="#contact" class="w1">Nimbus App<small>Brand identity</small></a>
+<a href="#contact" class="w2">Sweet Spot Café<small>Packaging</small></a>
+<a href="#contact" class="w3">Kora Fitness<small>Social media</small></a>
+<a href="#contact" class="w4">Greenleaf<small>Logo & website</small></a>
+</div></div></section>
+<section id="contact" style="padding-top:0"><div class="wrap">
+<div class="contact"><h2>Have a project in mind?</h2><p>Tell us what you need. We reply within one working day.</p>
+<a class="btn" href="mailto:hello@pixelwerk.studio">Email us</a></div>
+<footer><span>© 2026 Pixelwerk Studio</span><span>hello@pixelwerk.studio</span></footer>
+</div></section>
+</body>
+</html>
